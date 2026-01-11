@@ -35,7 +35,12 @@ function HomePage() {
   return (
     <div className="flex min-h-screen items-center justify-center p-4">
       <div className="w-full max-w-md space-y-4">
-        <form onSubmit={handleSearch} className="flex flex-col gap-2">
+        <form
+          onSubmit={(e) => {
+            void handleSearch(e);
+          }}
+          className="flex flex-col gap-2"
+        >
           <Input
             type="text"
             placeholder={t('common.enterCompanyTicker')}

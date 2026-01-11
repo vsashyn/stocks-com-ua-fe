@@ -1,9 +1,9 @@
-import { useEffect } from 'react';
+import { useEffect, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { Language } from '@/lib/i18n';
 
 interface I18nProviderProps {
-  children: React.ReactNode;
+  children: ReactNode;
 }
 
 export function I18nProvider({ children }: I18nProviderProps) {

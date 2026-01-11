@@ -54,6 +54,13 @@ export default [
   },
   prettier,
   {
-    ignores: ['node_modules/**', 'dist/**', 'build/**', '*.config.{js,mjs,ts}'],
+    ignores: [
+      'node_modules/**',
+      'dist/**',
+      'build/**',
+      '.output/**',
+      '.vercel/**',
+      '*.config.{js,mjs,ts}',
+    ],
   },
 ];
