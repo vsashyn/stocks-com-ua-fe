@@ -1,10 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import type { StockMetric, StockData } from '@/lib/api';
 import type { Language } from '@/lib/i18n';
 import { formatValue, getChangeValueColor } from '@/lib/format';
@@ -94,7 +89,8 @@ function MetricRow({ metric, language, isPrimary }: MetricRowProps) {
         className={cn(
           'text-right shrink-0 tabular-nums',
           isPrimary ? 'font-semibold' : 'font-medium',
-          valueColor || (isPrimary ? 'text-foreground' : 'text-muted-foreground')
+          valueColor ||
+            (isPrimary ? 'text-foreground' : 'text-muted-foreground')
         )}
       >
         {value}

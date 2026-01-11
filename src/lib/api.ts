@@ -29,7 +29,6 @@ export interface StockApiResponse {
   message?: string;
 }
 
-
 export async function fetchStockData(
   ticker: string
 ): Promise<StockApiResponse> {

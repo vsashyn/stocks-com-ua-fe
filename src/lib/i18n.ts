@@ -10,22 +10,20 @@ function getStoredLanguage(): Language {
   return (localStorage.getItem('language') as Language) || 'uk';
 }
 
-i18n
-  .use(initReactI18next)
-  .init({
-    resources: {
-      en: {
-        translation: enTranslations,
-      },
-      uk: {
-        translation: ukTranslations,
-      },
+i18n.use(initReactI18next).init({
+  resources: {
+    en: {
+      translation: enTranslations,
     },
-    lng: getStoredLanguage(),
-    fallbackLng: 'uk',
-    interpolation: {
-      escapeValue: false,
+    uk: {
+      translation: ukTranslations,
     },
-  });
+  },
+  lng: getStoredLanguage(),
+  fallbackLng: 'uk',
+  interpolation: {
+    escapeValue: false,
+  },
+});
 
 export default i18n;
