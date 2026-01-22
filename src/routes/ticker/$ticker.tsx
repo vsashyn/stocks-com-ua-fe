@@ -36,7 +36,7 @@ function TickerPage() {
               <ArrowLeft className="size-5" />
             </Link>
           </Button>
-          <h1 className="text-2xl sm:text-3xl font-bold text-foreground truncate min-w-0">
+          <h1 className="text-2xl sm:text-3xl font-bold text-red-600 truncate min-w-0">
             {ticker}
           </h1>
         </div>
