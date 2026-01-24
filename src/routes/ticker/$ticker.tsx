@@ -32,11 +32,11 @@ function TickerPage() {
       <div className="mx-auto max-w-6xl w-full">
         <div className="mb-6 flex items-center gap-2 sm:gap-4 min-w-0">
           <Button variant="ghost" size="icon" asChild className="shrink-0">
-            <Link to="/">
-              <ArrowLeft className="size-5" />
+            <Link to="/" aria-label="Go back">
+              <ArrowLeft className="size-5" aria-hidden="true" />
             </Link>
           </Button>
-          <h1 className="text-2xl sm:text-3xl font-bold text-red-600 truncate min-w-0">
+          <h1 className="text-2xl sm:text-3xl font-bold text-destructive truncate min-w-0">
             {ticker}
           </h1>
         </div>

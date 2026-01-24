@@ -41,7 +41,11 @@ function HomePage() {
           }}
           className="flex flex-col gap-2"
         >
+          <label htmlFor="ticker-input" className="sr-only">
+            {t('common.enterCompanyTicker')}
+          </label>
           <Input
+            id="ticker-input"
             type="text"
             placeholder={t('common.enterCompanyTicker')}
             className="w-full"
@@ -52,7 +56,7 @@ function HomePage() {
           <Button type="submit" disabled={isLoading} className="w-full">
             {isLoading ? (
               <>
-                <Loader2 className="animate-spin" />
+                <Loader2 className="animate-spin" aria-hidden="true" />
                 {t('common.search')}
               </>
             ) : (

@@ -10,12 +10,14 @@ export function ThemeToggle() {
       variant="ghost"
       size="icon"
       onClick={toggleTheme}
-      aria-label="Toggle theme"
+      aria-label={
+        effectiveTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'
+      }
     >
       {effectiveTheme === 'dark' ? (
-        <Sun className="size-5" />
+        <Sun className="size-5" aria-hidden="true" />
       ) : (
-        <Moon className="size-5" />
+        <Moon className="size-5" aria-hidden="true" />
       )}
     </Button>
   );
